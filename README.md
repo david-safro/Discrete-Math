@@ -7,7 +7,7 @@ This repository is inspired by the classic textbook:
 > Edgar G. Goodaire & Michael M. Parmenter  
 > Pearson Prentice Hall, 2006  
 
-⚠️ **Disclaimer**: This repo does **not** contain the book itself (it’s copyrighted).  
+⚠️ **Disclaimer**: This repo does contain the book itself (yes it’s copyrighted).  
 Instead, it contains **my notes, code snippets, exercises, visualizations, and explorations** based on the topics covered in the book.  
 
 ---
